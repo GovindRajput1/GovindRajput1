@@ -1,16 +1,31 @@
-## Hi there 👋
+# Hi, I'm Govind Rajput 👋
 
-<!--
-**GovindRajput1/GovindRajput1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Full-Stack Developer based in Delhi, India
 
-Here are some ideas to get you started:
+I build practical, user-friendly web applications and websites for businesses and everyday users. I currently work as a **Web Developer at Live Smart Solutions** and enjoy turning ideas into clean, responsive and reliable digital products.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am open to **full-time opportunities** as well as **website projects for small businesses**.
+
+## Tech Stack
+
+- **Languages:** Python, JavaScript
+- **Back End:** Django, Node.js
+- **Front End:** React, HTML, CSS
+- **Databases:** MySQL, MongoDB
+- **Tools & Platforms:** Git, GitHub
+
+## Featured Projects
+
+- **[mynotebook](https://github.com/GovindRajput1/mynotebook)** — A notebook application for organising and managing personal notes.
+- **[ChatApp](https://github.com/GovindRajput1/ChatApp)** — A chat application built to explore real-time communication.
+- **[thecodebyte](https://thecodebyte.netlify.app)** — My portfolio and online home for my work.
+
+## Connect With Me
+
+- 🌐 **Portfolio:** [thecodebyte.netlify.app](https://thecodebyte.netlify.app)
+- 💼 **LinkedIn:** [linkedin.com/in/govind-rajput1](https://www.linkedin.com/in/govind-rajput1)
+- 📸 **Instagram:** [@thecodebyte](https://www.instagram.com/thecodebyte)
+
+---
+
+Thanks for visiting my profile. Feel free to explore my repositories and connect with me.
